@@ -1,10 +1,6 @@
 # Preoperative hepatic and systemic metabolic adaptability signatures inform long-term weight loss after bariatric surgery
 This repository contains the code and generated manuscript materials for analyses of preoperative clinical, metabolomic, transcriptomic, metagenomic, and integrative machine-learning signatures associated with weight loss five years after bariatric surgery.
-The primary outcome is percentage total weight loss (%TWL), calculated from baseline and five-year weight:
-
-\[
-\mathrm{\%TWL} = \frac{\mathrm{baseline\ weight}-\mathrm{follow-up\ weight}}{\mathrm{baseline\ weight}}\times100
-\]
+The primary outcome is percentage total weight loss (%TWL).
 
 ## Repository overview
 - `omics_analyses/` — stage-specific analyses of baseline characteristics, weight-loss trajectories, tissue transcriptomics, metabolomics, and fecal metagenomics.
