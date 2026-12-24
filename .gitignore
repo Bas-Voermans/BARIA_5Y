@@ -1,0 +1,11 @@
+#main data directory
+**/data/interim/
+**/data/raw/
+
+
+**/multi_omics_integration/transcriptomics_metabolomics_integration/metadata
+**/multi_omics_integration/transcriptomics_metabolomics_integration/tables
+
+**/multi_omics_integration/machine_learning/tmp
+**/multi_omics_integration/machine_learning/results
+**/multi_omics_integration/machine_learning/subscripts/tmp
